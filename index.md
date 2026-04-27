@@ -14,6 +14,7 @@ permalink: /
 
 - [Политика конфиденциальности](./privacy-policy/) (русский)
 - [Privacy Policy](./privacy-policy-en/) (English)
+- [Поддержка / Support](./support/)
 
 ## Контакты
 
