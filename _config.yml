@@ -1,0 +1,13 @@
+title: WinCalc
+description: Профессиональный калькулятор ПВХ-окон и дверей для оконных компаний Казахстана
+theme: jekyll-theme-cayman
+lang: ru
+exclude:
+  - "*.docx"
+  - "*.xlsx"
+  - market-analysis.md
+  - architecture.md
+  - ux-plan.md
+  - roadmap.md
+  - appstore-metadata.md
+  - superpowers/
